@@ -2,7 +2,7 @@
   "appId": "",
   "appDisplayName": "Dataversedemo2",
   "description": null,
-  "environmentId": "2ed39957-2975-e767-8aea-9c2ee0cd61dc",
+  "environmentId": "ttttt",
   "buildPath": "./dist",
   "buildEntryPoint": "index.html",
   "logoPath": "Default",
@@ -12,7 +12,7 @@
   "databaseReferences": {
     "default.cds": {
       "state": "Configured",
-      "instanceUrl": "https://org0879f523.crm8.dynamics.com/",
+      "instanceUrl": "https://tttt.crm8.dynamics.com/",
       "webApiVersion": "v9.0",
       "dataSources": {
         "users": {
