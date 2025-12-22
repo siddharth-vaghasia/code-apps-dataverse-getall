@@ -2,7 +2,7 @@
   "appId": "",
   "appDisplayName": "Dataversedemo2",
   "description": null,
-  "environmentId": "ttttt",
+  "environmentId": "9df9a0de-4d90-e64b-8d1c-af20658136d1",
   "buildPath": "./dist",
   "buildEntryPoint": "index.html",
   "logoPath": "Default",
@@ -12,12 +12,12 @@
   "databaseReferences": {
     "default.cds": {
       "state": "Configured",
-      "instanceUrl": "https://tttt.crm8.dynamics.com/",
+      "instanceUrl": "https://org2997370c.crm8.dynamics.com/",
       "webApiVersion": "v9.0",
       "dataSources": {
-        "users": {
-          "entitySetName": "systemusers",
-          "logicalName": "systemuser",
+        "superheroes_tests": {
+          "entitySetName": "cree0_superheroes_tests",
+          "logicalName": "cree0_superheroes_test",
           "isHidden": false
         }
       },

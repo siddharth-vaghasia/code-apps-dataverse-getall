@@ -5,6 +5,13 @@
  */
 
 export const dataSourcesInfo = {
+  "cree0_superheroes_tests": {
+    "tableId": "",
+    "version": "",
+    "primaryKey": "cree0_superheroes_testid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
+  },
   "systemusers": {
     "tableId": "",
     "version": "",

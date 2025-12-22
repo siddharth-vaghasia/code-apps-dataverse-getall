@@ -5,7 +5,9 @@
 
 // Models
 export * as CommonModels from './models/CommonModels';
+export * as Cree0_superheroes_testsModel from './models/Cree0_superheroes_testsModel';
 export * as SystemusersModel from './models/SystemusersModel';
 
 // Services
+export * from './services/Cree0_superheroes_testsService';
 export * from './services/SystemusersService';
